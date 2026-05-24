@@ -1,0 +1,3402 @@
+[
+  {
+    "complaint_id": "CMP-9999000",
+    "timestamp": "2024-09-03T12:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "NY",
+      "zip_code": "55511"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998999",
+    "timestamp": "2024-09-03T11:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "SC",
+      "zip_code": "10547"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998998",
+    "timestamp": "2024-09-03T10:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "IL",
+      "zip_code": "16922"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998997",
+    "timestamp": "2024-09-03T09:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "MI",
+      "zip_code": "37510"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998996",
+    "timestamp": "2024-09-03T08:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "IL",
+      "zip_code": "47386"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998995",
+    "timestamp": "2024-09-03T07:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "PA",
+      "zip_code": "96059"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998994",
+    "timestamp": "2024-09-03T06:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "SC",
+      "zip_code": "96079"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998993",
+    "timestamp": "2024-09-03T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "MI",
+      "zip_code": "27246"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998992",
+    "timestamp": "2024-09-03T04:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "PA",
+      "zip_code": "98110"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998991",
+    "timestamp": "2024-09-03T03:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "TX",
+      "zip_code": "39852"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998990",
+    "timestamp": "2024-09-03T02:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "PA",
+      "zip_code": "87786"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998989",
+    "timestamp": "2024-09-03T01:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "TX",
+      "zip_code": "36837"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998988",
+    "timestamp": "2024-09-03T00:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "SC",
+      "zip_code": "55909"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998987",
+    "timestamp": "2024-09-02T23:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "FL",
+      "zip_code": "39277"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998986",
+    "timestamp": "2024-09-02T22:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "NJ",
+      "zip_code": "47388"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998985",
+    "timestamp": "2024-09-02T21:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "IL",
+      "zip_code": "42251"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998984",
+    "timestamp": "2024-09-02T20:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "NJ",
+      "zip_code": "13013"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998983",
+    "timestamp": "2024-09-02T19:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "FL",
+      "zip_code": "62749"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998982",
+    "timestamp": "2024-09-02T18:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "NY",
+      "zip_code": "42603"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998981",
+    "timestamp": "2024-09-02T17:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NY",
+      "zip_code": "44391"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998980",
+    "timestamp": "2024-09-02T16:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "PA",
+      "zip_code": "74200"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998979",
+    "timestamp": "2024-09-02T15:00:00-05:00",
+    "source": "Email",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "MA",
+      "zip_code": "29645"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998978",
+    "timestamp": "2024-09-02T14:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "IL",
+      "zip_code": "62373"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998977",
+    "timestamp": "2024-09-02T13:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "MI",
+      "zip_code": "53949"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998976",
+    "timestamp": "2024-09-02T12:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "MI",
+      "zip_code": "19253"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998975",
+    "timestamp": "2024-09-02T11:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "SC",
+      "zip_code": "74248"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998974",
+    "timestamp": "2024-09-02T10:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "FL",
+      "zip_code": "84575"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998973",
+    "timestamp": "2024-09-02T09:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "SC",
+      "zip_code": "74965"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998972",
+    "timestamp": "2024-09-02T08:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "CA",
+      "zip_code": "98237"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998971",
+    "timestamp": "2024-09-02T07:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "NY",
+      "zip_code": "43979"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998970",
+    "timestamp": "2024-09-02T06:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "TX",
+      "zip_code": "81763"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998969",
+    "timestamp": "2024-09-02T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "NJ",
+      "zip_code": "13711"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998968",
+    "timestamp": "2024-09-02T04:00:00-05:00",
+    "source": "Web",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "CA",
+      "zip_code": "35728"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998967",
+    "timestamp": "2024-09-02T03:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "FL",
+      "zip_code": "28303"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998966",
+    "timestamp": "2024-09-02T02:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "CA",
+      "zip_code": "86685"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998965",
+    "timestamp": "2024-09-02T01:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "NY",
+      "zip_code": "59257"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998964",
+    "timestamp": "2024-09-02T00:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "IL",
+      "zip_code": "79575"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998963",
+    "timestamp": "2024-09-01T23:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "FL",
+      "zip_code": "89951"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998962",
+    "timestamp": "2024-09-01T22:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "CA",
+      "zip_code": "60426"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998961",
+    "timestamp": "2024-09-01T21:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "IL",
+      "zip_code": "52102"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998960",
+    "timestamp": "2024-09-01T20:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "SC",
+      "zip_code": "21250"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998959",
+    "timestamp": "2024-09-01T19:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "CA",
+      "zip_code": "24884"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998958",
+    "timestamp": "2024-09-01T18:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "PA",
+      "zip_code": "13215"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998957",
+    "timestamp": "2024-09-01T17:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "MA",
+      "zip_code": "93929"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998956",
+    "timestamp": "2024-09-01T16:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "IL",
+      "zip_code": "68493"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998955",
+    "timestamp": "2024-09-01T15:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "IL",
+      "zip_code": "79736"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998954",
+    "timestamp": "2024-09-01T14:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "MI",
+      "zip_code": "34861"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998953",
+    "timestamp": "2024-09-01T13:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "FL",
+      "zip_code": "76360"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998952",
+    "timestamp": "2024-09-01T12:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "NY",
+      "zip_code": "57305"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998951",
+    "timestamp": "2024-09-01T11:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "MA",
+      "zip_code": "58250"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998950",
+    "timestamp": "2024-09-01T10:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "FL",
+      "zip_code": "14311"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998949",
+    "timestamp": "2024-09-01T09:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "MA",
+      "zip_code": "92025"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998948",
+    "timestamp": "2024-09-01T08:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "IL",
+      "zip_code": "27787"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998947",
+    "timestamp": "2024-09-01T07:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "PA",
+      "zip_code": "98552"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998946",
+    "timestamp": "2024-09-01T06:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "MI",
+      "zip_code": "45724"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998945",
+    "timestamp": "2024-09-01T05:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "MA",
+      "zip_code": "80267"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998944",
+    "timestamp": "2024-09-01T04:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "NY",
+      "zip_code": "50546"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998943",
+    "timestamp": "2024-09-01T03:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NJ",
+      "zip_code": "34348"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998942",
+    "timestamp": "2024-09-01T02:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "TX",
+      "zip_code": "41154"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998941",
+    "timestamp": "2024-09-01T01:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "FL",
+      "zip_code": "41122"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998940",
+    "timestamp": "2024-09-01T00:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "NY",
+      "zip_code": "98919"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998939",
+    "timestamp": "2024-08-31T23:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "MA",
+      "zip_code": "38542"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998938",
+    "timestamp": "2024-08-31T22:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "NJ",
+      "zip_code": "85958"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998937",
+    "timestamp": "2024-08-31T21:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "SC",
+      "zip_code": "21843"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998936",
+    "timestamp": "2024-08-31T20:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "FL",
+      "zip_code": "25253"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998935",
+    "timestamp": "2024-08-31T19:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "PA",
+      "zip_code": "53797"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998934",
+    "timestamp": "2024-08-31T18:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "SC",
+      "zip_code": "81771"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998933",
+    "timestamp": "2024-08-31T17:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "NY",
+      "zip_code": "81587"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998932",
+    "timestamp": "2024-08-31T16:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "IL",
+      "zip_code": "44137"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998931",
+    "timestamp": "2024-08-31T15:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "NJ",
+      "zip_code": "74543"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998930",
+    "timestamp": "2024-08-31T14:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "IL",
+      "zip_code": "95389"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998929",
+    "timestamp": "2024-08-31T13:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "PA",
+      "zip_code": "77923"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998928",
+    "timestamp": "2024-08-31T12:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "CA",
+      "zip_code": "74220"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998927",
+    "timestamp": "2024-08-31T11:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "MA",
+      "zip_code": "77654"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998926",
+    "timestamp": "2024-08-31T10:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "NJ",
+      "zip_code": "11636"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998925",
+    "timestamp": "2024-08-31T09:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "PA",
+      "zip_code": "51614"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998924",
+    "timestamp": "2024-08-31T08:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "TX",
+      "zip_code": "14248"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998923",
+    "timestamp": "2024-08-31T07:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "TX",
+      "zip_code": "65243"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998922",
+    "timestamp": "2024-08-31T06:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "SC",
+      "zip_code": "89342"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998921",
+    "timestamp": "2024-08-31T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "SC",
+      "zip_code": "49655"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998920",
+    "timestamp": "2024-08-31T04:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "CA",
+      "zip_code": "54209"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998919",
+    "timestamp": "2024-08-31T03:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "IL",
+      "zip_code": "11714"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998918",
+    "timestamp": "2024-08-31T02:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "MI",
+      "zip_code": "34563"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998917",
+    "timestamp": "2024-08-31T01:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "MA",
+      "zip_code": "49041"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998916",
+    "timestamp": "2024-08-31T00:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "NJ",
+      "zip_code": "88988"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998915",
+    "timestamp": "2024-08-30T23:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "MI",
+      "zip_code": "16337"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998914",
+    "timestamp": "2024-08-30T22:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "MI",
+      "zip_code": "40751"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998913",
+    "timestamp": "2024-08-30T21:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "NY",
+      "zip_code": "91668"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998912",
+    "timestamp": "2024-08-30T20:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NJ",
+      "zip_code": "38771"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998911",
+    "timestamp": "2024-08-30T19:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "CA",
+      "zip_code": "33161"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998910",
+    "timestamp": "2024-08-30T18:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "MA",
+      "zip_code": "59600"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998909",
+    "timestamp": "2024-08-30T17:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "NY",
+      "zip_code": "20496"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998908",
+    "timestamp": "2024-08-30T16:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NJ",
+      "zip_code": "50777"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998907",
+    "timestamp": "2024-08-30T15:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "SC",
+      "zip_code": "43604"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998906",
+    "timestamp": "2024-08-30T14:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NY",
+      "zip_code": "81996"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998905",
+    "timestamp": "2024-08-30T13:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "TX",
+      "zip_code": "38329"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998904",
+    "timestamp": "2024-08-30T12:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "TX",
+      "zip_code": "20382"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998903",
+    "timestamp": "2024-08-30T11:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "PA",
+      "zip_code": "73080"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998902",
+    "timestamp": "2024-08-30T10:00:00-05:00",
+    "source": "Web",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "MA",
+      "zip_code": "69713"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998901",
+    "timestamp": "2024-08-30T09:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "SC",
+      "zip_code": "71720"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998900",
+    "timestamp": "2024-08-30T08:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NY",
+      "zip_code": "67489"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998899",
+    "timestamp": "2024-08-30T07:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "SC",
+      "zip_code": "87530"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998898",
+    "timestamp": "2024-08-30T06:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "CA",
+      "zip_code": "87247"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998897",
+    "timestamp": "2024-08-30T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "SC",
+      "zip_code": "40634"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998896",
+    "timestamp": "2024-08-30T04:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "NJ",
+      "zip_code": "89089"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998895",
+    "timestamp": "2024-08-30T03:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "MA",
+      "zip_code": "97603"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998894",
+    "timestamp": "2024-08-30T02:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "TX",
+      "zip_code": "87103"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998893",
+    "timestamp": "2024-08-30T01:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "IL",
+      "zip_code": "63111"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998892",
+    "timestamp": "2024-08-30T00:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "NY",
+      "zip_code": "73204"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998891",
+    "timestamp": "2024-08-29T23:00:00-05:00",
+    "source": "Email",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "TX",
+      "zip_code": "83112"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998890",
+    "timestamp": "2024-08-29T22:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "CA",
+      "zip_code": "82040"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998889",
+    "timestamp": "2024-08-29T21:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "NY",
+      "zip_code": "39730"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998888",
+    "timestamp": "2024-08-29T20:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "CA",
+      "zip_code": "90926"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998887",
+    "timestamp": "2024-08-29T19:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "MA",
+      "zip_code": "21367"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998886",
+    "timestamp": "2024-08-29T18:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "TX",
+      "zip_code": "95282"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998885",
+    "timestamp": "2024-08-29T17:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "SC",
+      "zip_code": "55818"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998884",
+    "timestamp": "2024-08-29T16:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "TX",
+      "zip_code": "51890"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998883",
+    "timestamp": "2024-08-29T15:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "TX",
+      "zip_code": "96072"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998882",
+    "timestamp": "2024-08-29T14:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "MA",
+      "zip_code": "42340"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998881",
+    "timestamp": "2024-08-29T13:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "NJ",
+      "zip_code": "16088"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998880",
+    "timestamp": "2024-08-29T12:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "TX",
+      "zip_code": "31983"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998879",
+    "timestamp": "2024-08-29T11:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NJ",
+      "zip_code": "33364"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998878",
+    "timestamp": "2024-08-29T10:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "PA",
+      "zip_code": "98441"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998877",
+    "timestamp": "2024-08-29T09:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "FL",
+      "zip_code": "85657"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998876",
+    "timestamp": "2024-08-29T08:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NY",
+      "zip_code": "45815"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998875",
+    "timestamp": "2024-08-29T07:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "PA",
+      "zip_code": "25586"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998874",
+    "timestamp": "2024-08-29T06:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "IL",
+      "zip_code": "66876"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998873",
+    "timestamp": "2024-08-29T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "TX",
+      "zip_code": "71518"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998872",
+    "timestamp": "2024-08-29T04:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "CA",
+      "zip_code": "37109"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998871",
+    "timestamp": "2024-08-29T03:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "PA",
+      "zip_code": "73189"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998870",
+    "timestamp": "2024-08-29T02:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "NY",
+      "zip_code": "20065"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998869",
+    "timestamp": "2024-08-29T01:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "MI",
+      "zip_code": "82910"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998868",
+    "timestamp": "2024-08-29T00:00:00-05:00",
+    "source": "Email",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "PA",
+      "zip_code": "92718"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998867",
+    "timestamp": "2024-08-28T23:00:00-05:00",
+    "source": "Web",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "MI",
+      "zip_code": "18593"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998866",
+    "timestamp": "2024-08-28T22:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "NJ",
+      "zip_code": "93111"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998865",
+    "timestamp": "2024-08-28T21:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "MA",
+      "zip_code": "45369"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998864",
+    "timestamp": "2024-08-28T20:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "MI",
+      "zip_code": "46629"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998863",
+    "timestamp": "2024-08-28T19:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "SC",
+      "zip_code": "68898"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998862",
+    "timestamp": "2024-08-28T18:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "MA",
+      "zip_code": "11762"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998861",
+    "timestamp": "2024-08-28T17:00:00-05:00",
+    "source": "Email",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "MI",
+      "zip_code": "67691"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998860",
+    "timestamp": "2024-08-28T16:00:00-05:00",
+    "source": "Email",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "IL",
+      "zip_code": "94586"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998859",
+    "timestamp": "2024-08-28T15:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "MI",
+      "zip_code": "55879"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998858",
+    "timestamp": "2024-08-28T14:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "TX",
+      "zip_code": "65420"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998857",
+    "timestamp": "2024-08-28T13:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "NY",
+      "zip_code": "33207"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998856",
+    "timestamp": "2024-08-28T12:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "MI",
+      "zip_code": "28126"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998855",
+    "timestamp": "2024-08-28T11:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "PA",
+      "zip_code": "65321"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998854",
+    "timestamp": "2024-08-28T10:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "MA",
+      "zip_code": "51111"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998853",
+    "timestamp": "2024-08-28T09:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "MI",
+      "zip_code": "94256"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998852",
+    "timestamp": "2024-08-28T08:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "SC",
+      "zip_code": "94249"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998851",
+    "timestamp": "2024-08-28T07:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "IL",
+      "zip_code": "20594"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998850",
+    "timestamp": "2024-08-28T06:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "NJ",
+      "zip_code": "34120"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998849",
+    "timestamp": "2024-08-28T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "NJ",
+      "zip_code": "70886"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998848",
+    "timestamp": "2024-08-28T04:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NJ",
+      "zip_code": "68109"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998847",
+    "timestamp": "2024-08-28T03:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "NJ",
+      "zip_code": "30955"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998846",
+    "timestamp": "2024-08-28T02:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "IL",
+      "zip_code": "20801"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998845",
+    "timestamp": "2024-08-28T01:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "NJ",
+      "zip_code": "50157"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998844",
+    "timestamp": "2024-08-28T00:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "MI",
+      "zip_code": "58853"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998843",
+    "timestamp": "2024-08-27T23:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "PA",
+      "zip_code": "99818"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998842",
+    "timestamp": "2024-08-27T22:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "MA",
+      "zip_code": "26865"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998841",
+    "timestamp": "2024-08-27T21:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "IL",
+      "zip_code": "48784"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998840",
+    "timestamp": "2024-08-27T20:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "NJ",
+      "zip_code": "50271"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998839",
+    "timestamp": "2024-08-27T19:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "CA",
+      "zip_code": "16036"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998838",
+    "timestamp": "2024-08-27T18:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "IL",
+      "zip_code": "57524"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998837",
+    "timestamp": "2024-08-27T17:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I submitted all required documents for verification but the loan application status has not been updated.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "MA",
+      "zip_code": "38124"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998836",
+    "timestamp": "2024-08-27T16:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "JPMORGAN CHASE & CO.",
+      "state": "CA",
+      "zip_code": "31368"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998835",
+    "timestamp": "2024-08-27T15:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "MI",
+      "zip_code": "56260"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998834",
+    "timestamp": "2024-08-27T14:00:00-05:00",
+    "source": "Web",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "NJ",
+      "zip_code": "47622"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998833",
+    "timestamp": "2024-08-27T13:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "PA",
+      "zip_code": "99757"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998832",
+    "timestamp": "2024-08-27T12:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "NJ",
+      "zip_code": "14505"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998831",
+    "timestamp": "2024-08-27T11:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "MI",
+      "zip_code": "13041"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998830",
+    "timestamp": "2024-08-27T10:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "MI",
+      "zip_code": "14284"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998829",
+    "timestamp": "2024-08-27T09:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Discover Financial Services",
+      "state": "PA",
+      "zip_code": "93153"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998828",
+    "timestamp": "2024-08-27T08:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "TransUnion",
+      "state": "MA",
+      "zip_code": "37359"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998827",
+    "timestamp": "2024-08-27T07:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "NY",
+      "zip_code": "23591"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998826",
+    "timestamp": "2024-08-27T06:00:00-05:00",
+    "source": "Web",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "CA",
+      "zip_code": "11319"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998825",
+    "timestamp": "2024-08-27T05:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I requested removal of incorrect information from my report but no action has been taken so far.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "TX",
+      "zip_code": "77407"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998824",
+    "timestamp": "2024-08-27T04:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "PA",
+      "zip_code": "95019"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998823",
+    "timestamp": "2024-08-27T03:00:00-05:00",
+    "source": "Web",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "IL",
+      "zip_code": "96359"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998822",
+    "timestamp": "2024-08-27T02:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "FL",
+      "zip_code": "64342"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998821",
+    "timestamp": "2024-08-27T01:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "NY",
+      "zip_code": "63571"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998820",
+    "timestamp": "2024-08-27T00:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "TX",
+      "zip_code": "62359"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998819",
+    "timestamp": "2024-08-26T23:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "SC",
+      "zip_code": "36619"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998818",
+    "timestamp": "2024-08-26T22:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Wells Fargo",
+      "state": "NY",
+      "zip_code": "17527"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998817",
+    "timestamp": "2024-08-26T21:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "MA",
+      "zip_code": "15714"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998816",
+    "timestamp": "2024-08-26T20:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "MI",
+      "zip_code": "89556"
+    },
+    "ground_truth": {
+      "category": "Bank account or service",
+      "sub_category": "Checking account",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998815",
+    "timestamp": "2024-08-26T19:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "TX",
+      "zip_code": "51193"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998814",
+    "timestamp": "2024-08-26T18:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "PA",
+      "zip_code": "84090"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998813",
+    "timestamp": "2024-08-26T17:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "NJ",
+      "zip_code": "53900"
+    },
+    "ground_truth": {
+      "category": "Money transfer",
+      "sub_category": "Domestic transfer",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998812",
+    "timestamp": "2024-08-26T16:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "There are multiple fraudulent inquiries listed on my credit report that I never authorized.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "MA",
+      "zip_code": "99899"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998811",
+    "timestamp": "2024-08-26T15:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "MI",
+      "zip_code": "20705"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998810",
+    "timestamp": "2024-08-26T14:00:00-05:00",
+    "source": "Web",
+    "raw_text": "I noticed unauthorized transactions on my account and customer support has not resolved the issue despite multiple follow ups.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "MI",
+      "zip_code": "87276"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Low",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998809",
+    "timestamp": "2024-08-26T13:00:00-05:00",
+    "source": "Web",
+    "raw_text": "The debt collection agency contacted me regarding an account that I do not recognize and failed to provide proper validation.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "PA",
+      "zip_code": "23211"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "Medium",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998808",
+    "timestamp": "2024-08-26T12:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "EQUIFAX, INC.",
+      "state": "IL",
+      "zip_code": "45574"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998807",
+    "timestamp": "2024-08-26T11:00:00-05:00",
+    "source": "Mobile App",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "CA",
+      "zip_code": "40911"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "Medium",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998806",
+    "timestamp": "2024-08-26T10:00:00-05:00",
+    "source": "Email",
+    "raw_text": "The mobile banking application crashes frequently during fund transfer attempts.",
+    "metadata": {
+      "company": "Citibank",
+      "state": "NJ",
+      "zip_code": "47036"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998805",
+    "timestamp": "2024-08-26T09:00:00-05:00",
+    "source": "Email",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Capital One",
+      "state": "NJ",
+      "zip_code": "43967"
+    },
+    "ground_truth": {
+      "category": "Personal loan",
+      "sub_category": "Installment loan",
+      "priority": "High",
+      "escalation_risk": false
+    }
+  },
+  {
+    "complaint_id": "CMP-9998804",
+    "timestamp": "2024-08-26T08:00:00-05:00",
+    "source": "Email",
+    "raw_text": "My account was locked unexpectedly and I was unable to access online banking services for several days.",
+    "metadata": {
+      "company": "Aargon Agency, Inc.",
+      "state": "TX",
+      "zip_code": "39175"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998803",
+    "timestamp": "2024-08-26T07:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "The refund for a disputed transaction has still not been processed after several weeks.",
+    "metadata": {
+      "company": "Experian Information Solutions Inc.",
+      "state": "MA",
+      "zip_code": "28494"
+    },
+    "ground_truth": {
+      "category": "Credit reporting or other personal consumer reports",
+      "sub_category": "Credit reporting",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998802",
+    "timestamp": "2024-08-26T06:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "My credit report contains inaccurate late payment remarks which are negatively affecting my credit score.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "PA",
+      "zip_code": "50156"
+    },
+    "ground_truth": {
+      "category": "Credit card",
+      "sub_category": "General-purpose credit card or charge card",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  },
+  {
+    "complaint_id": "CMP-9998801",
+    "timestamp": "2024-08-26T05:00:00-05:00",
+    "source": "Call Center",
+    "raw_text": "I was charged additional fees without any prior notice and the bank representatives could not explain the charges clearly.",
+    "metadata": {
+      "company": "Bank of America",
+      "state": "FL",
+      "zip_code": "79058"
+    },
+    "ground_truth": {
+      "category": "Debt collection",
+      "sub_category": "Other debt",
+      "priority": "High",
+      "escalation_risk": true
+    }
+  }
+]
